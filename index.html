@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌦 Weather App</h1>
+
+    <input type="text" id="city" placeholder="Enter City">
+    <button onclick="getWeather()">Search</button>
+
+    <div id="result"></div>
+    
+</div>
+<div id="forecast"></div>
+<button onclick="getLocation()">📍 Use My Location</button>
+<!-- Language Selector -->
+<div class="language-box">
+
+
+    <label for="language">🌐 Language:</label>
+
+    <select id="language">
+
+        <option value="english">English</option>
+
+        <option value="marathi">मराठी</option>
+
+        <option value="hindi">हिंदी</option>
+
+    </select>
+
+</div>
+<div id="result"></div>
+
+<div id="forecast"></div>
+
+<div id="hourly"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
